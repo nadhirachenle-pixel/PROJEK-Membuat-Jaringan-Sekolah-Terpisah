@@ -31,8 +31,8 @@ VLAN Filtering mengaktifkan penyekatannya.
 No	Aturan	Fungsi
 0	accept established, related	Balasan dari koneksi yang sudah diizinkan boleh lewat
 
-
-
 1	Siswa → Guru drop	Melindungi data guru
 2	Tamu → Guru drop	Melindungi data guru
 3	Tamu → Siswa drop	Melindungi perangkat siswa
+
+<img width="406" height="809" alt="Untitled" src="https://github.com/user-attachments/assets/e2ffcbb0-38fa-424b-8bf2-f0a2ab10a140" />
